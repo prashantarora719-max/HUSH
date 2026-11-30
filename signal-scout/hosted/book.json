@@ -1,11 +1,11 @@
 {
-  "refreshed": "2026-11-23",
+  "refreshed": "2026-11-30",
   "accounts": [
     {
       "name": "E2E Networks",
       "website": "e2enetworks.com",
       "seats": null,
-      "researched": "2026-11-23",
+      "researched": "2026-11-30",
       "brief": {
         "company_summary": "NSE-listed Indian cloud and AI infrastructure provider (GPU cloud), headquartered in Delhi. Larsen & Toubro has been a minority strategic shareholder since a deal announced in November 2024.",
         "open_gtm_roles": [
@@ -13,15 +13,22 @@
             "title": "Enterprise Sales (10 to 15 years experience)",
             "team": "Sales",
             "location": "Mumbai / Bengaluru",
-            "url": "https://freehire.me/jobs/enterprise-sales-e2e-networks-dla3flhr",
+            "url": "https://www.e2enetworks.com/careers/jobs/all",
             "needs_seat": true
           },
           {
-            "title": "Enterprise Sales Manager, BFSI",
-            "team": "Sales",
-            "location": "Karnataka / Maharashtra",
-            "url": "https://freehire.me/companies/e2e-networks",
+            "title": "Assistant Vice President, Commercial",
+            "team": "Commercial",
+            "location": "Delhi",
+            "url": "https://www.e2enetworks.com/careers/jobs/all",
             "needs_seat": true
+          },
+          {
+            "title": "Manager, Revenue Operations (4 to 6 years experience)",
+            "team": "Revenue Operations",
+            "location": "Delhi",
+            "url": "https://www.e2enetworks.com/careers/jobs/all",
+            "needs_seat": false
           },
           {
             "title": "Inside Sales Executive",
@@ -31,10 +38,10 @@
             "needs_seat": true
           },
           {
-            "title": "Assistant Vice President, Commercial",
-            "team": "Commercial",
-            "location": "Delhi",
-            "url": "https://www.glassdoor.co.in/Jobs/E2E-Networks-Jobs-E862198.htm",
+            "title": "Enterprise Sales Manager, BFSI",
+            "team": "Sales",
+            "location": "Karnataka / Maharashtra",
+            "url": "https://freehire.me/companies/e2e-networks",
             "needs_seat": true
           }
         ],
@@ -72,13 +79,13 @@
           },
           {
             "category": "gtm_hiring",
-            "title": "Four open sales roles, weighted toward enterprise sellers",
-            "detail": "Job boards show an Enterprise Sales role in Mumbai / Bengaluru (10 to 15 years, targeting funded startups, unicorns and global capability centres) and an Enterprise Sales Manager for banking, financial services and insurance accounts in Karnataka and Maharashtra. An Inside Sales Executive (Delhi NCR) and an Assistant Vice President, Commercial (Delhi) were listed last week and could not be re-confirmed this week.",
+            "title": "Five open GTM roles, including a new Revenue Operations manager",
+            "detail": "The company's careers page lists Enterprise Sales (Mumbai / Bengaluru, 10 to 15 years, new-logo acquisition across startups and global capability centres), an Assistant Vice President, Commercial (Delhi) and a Manager, Revenue Operations (Delhi). Job boards also show an Inside Sales Executive (Delhi NCR, undated) and an Enterprise Sales Manager for BFSI, which did not reappear in this week's search.",
             "date": "2026-11",
-            "source_name": "freehire",
-            "source_url": "https://freehire.me/jobs/enterprise-sales-e2e-networks-dla3flhr",
+            "source_name": "E2E Networks careers page",
+            "source_url": "https://www.e2enetworks.com/careers/jobs/all",
             "strength": 2,
-            "navigator_angle": "Sellers are being hired by segment (BFSI, startups, capability centres) and by region. Each is a new territory to map and a seat needed from day one."
+            "navigator_angle": "Four of these roles prospect or manage accounts and need a seat from day one. The Revenue Operations hire is the person who will own sales tooling and seat allocation."
           },
           {
             "category": "expansion",
@@ -102,8 +109,8 @@
           },
           {
             "category": "subsidiary",
-            "title": "New wholly owned US subsidiary, Jarvis Labs AI Inc.",
-            "detail": "Disclosed to the exchanges on 20 November 2026, effective 19 November, for USD 40,000. Reports differ on whether this is an acquisition of an existing company or a newly incorporated Delaware entity; either way it gives E2E a US arm for its cloud GPU business.",
+            "title": "Acquired 100% of US-based Jarvis Labs AI Inc.",
+            "detail": "Disclosed to the exchanges on 20 November 2026: E2E bought the full shareholding for USD 40,000, making it a wholly owned subsidiary from 19 November. The Delaware entity was incorporated in June 2026 and has not yet started operations, so this is a foothold for US business, not an acquired sales team.",
             "date": "2026-11-20",
             "source_name": "Angel One",
             "source_url": "https://angelone.in/news/stocks/e2e-networks-share-price-in-focus-acquires-100-stake-in-us-based-jarvis-labs-ai-inc",
@@ -122,28 +129,38 @@
           },
           {
             "category": "risk",
-            "title": "Share price fell about 15% in the week of 16 to 20 November",
-            "detail": "The stock hit its lower circuit limit on four days and closed near ₹475 while the wider market rose. No cause has been disclosed.",
-            "date": "2026-11-20",
-            "source_name": "MarketsMojo",
-            "source_url": "https://www.marketsmojo.com/news/stocks-in-action/e2e-networks-declines-1519-7-key-events-shaping-the-week-4270355",
+            "title": "Share price has fallen for two weeks",
+            "detail": "The stock fell about 15% in the week of 16 to 20 November and a further 5% to about ₹452 on 23 November, hitting its lower circuit limit several times. No cause has been disclosed.",
+            "date": "2026-11-23",
+            "source_name": "Business Upturn",
+            "source_url": "https://businessupturn.com/finance/stock-market/why-are-e2e-networks-shares-locked-at-the-5-lower-circuit-today/",
             "strength": 1,
             "navigator_angle": "Not a reason to hold back, since results and hiring are strong, but be aware of it: leadership may be more cost-conscious in the short term."
+          },
+          {
+            "category": "funding_growth",
+            "title": "₹136 crore GPU cloud order from an international AI model developer",
+            "detail": "Disclosed on 28 November 2026: a 36-month agreement worth about USD 14.63 million with an unnamed overseas AI foundation model developer. It is a multi-year commitment, not revenue already earned.",
+            "date": "2026-11-28",
+            "source_name": "Free Press Journal",
+            "source_url": "https://www.freepressjournal.in/business/e2e-networks-bags-136-crore-international-order-ai-cloud-computing-business-gets-major-boost",
+            "strength": 2,
+            "navigator_angle": "A second large contracted deal in a quarter, this one overseas. International enterprise selling is exactly where the team needs to find and map buyers it has no existing relationships with."
           }
         ],
         "talk_track": [
           "Anand Ganapathy joined as CRO in late September with a brief to build the GTM engine. Ask for an introduction and offer a review of how the team prospects today.",
-          "Sales hiring is now by segment: enterprise, BFSI, startups and capability centres. Each new seller starts with an empty territory, so agree how they get seats in week one.",
-          "A US subsidiary, Jarvis Labs AI Inc., was disclosed on 20 November. Ask who will own US selling and whether they are covered by the current agreement.",
-          "The business is moving from pay-as-you-go to multi-year enterprise contracts. That is committee selling, which is where account mapping in Sales Navigator pays off."
+          "E2E won a ₹136 crore, three-year order from an overseas AI developer on 28 November, and bought a US entity the week before. Ask how the team plans to find the next international customers.",
+          "Enterprise sales, inside sales and commercial roles are open. Each new seller starts with an empty territory, so agree how they get seats in week one.",
+          "A Revenue Operations manager is being hired. Offer to help that person set up seat allocation and usage reporting from the start."
         ],
         "email": {
           "subject": "Supporting the enterprise sales build-out",
-          "body": "Hi [Name],\n\nCongratulations on the Q2 results and on Anand joining as CRO. It looks like a big moment for the revenue team, with new enterprise and BFSI sales hires and the US entity announced last week.\n\nAs the team grows by segment and region, I would like to make sure Sales Navigator keeps up: new starters get access on day one, the right people have seats, and account mapping reflects the enterprise buyers you are now targeting, including in the US.\n\nCould we find 30 minutes in the next two weeks? If it is useful, I would also welcome an introduction to Anand so I can understand his priorities for the team.\n\nBest regards,\n[Your name]"
+          "body": "Hi [Name],\n\nCongratulations on the new international order announced last week, and on Anand joining as CRO. With enterprise sales hires under way and the US entity now in place, it looks like the revenue team is scaling quickly.\n\nI would like to make sure Sales Navigator keeps up with that: new starters get access on day one, the right people have seats, and the team can map buyers at international AI companies where you do not yet have relationships.\n\nCould we find 30 minutes in the next two weeks? If it is useful, I would also welcome an introduction to Anand so I can understand his priorities for the team.\n\nBest regards,\n[Your name]"
         },
         "confidence": "medium",
-        "caveats": "The company's own careers page could not be read, so open roles come from job boards and may be incomplete; two of the four roles (Inside Sales Executive and Assistant Vice President, Commercial) could not be re-confirmed this week. Reports conflict on whether Jarvis Labs AI Inc. was acquired or newly incorporated. Current seat count is not entered. No layoffs or leadership departures were found.",
-        "play": "Get an introduction to the new CRO, Anand Ganapathy, this month. Four sales roles are open across enterprise, BFSI and inside sales, and a US subsidiary was set up last week, so ask for a seat plan that covers the new sellers and whoever will sell into the US.",
+        "caveats": "Roles on the company's careers page come from a search summary of that page, since the page itself cannot be opened from here; the Inside Sales Executive listing is undated and the BFSI sales role did not reappear this week, so either may have closed. The international customer is unnamed. Current seat count is not entered. No layoffs or leadership departures were found.",
+        "play": "Get an introduction to the new CRO, Anand Ganapathy, before the year ends. The company just won a ₹136 crore overseas order, has four seat-eligible sales roles open and is hiring a Revenue Operations manager, so propose a seat plan for the new sellers and for international prospecting.",
         "contacts": [
           {
             "who": "Anand Ganapathy, Chief Revenue Officer",
@@ -155,7 +172,7 @@
           },
           {
             "who": "Sales operations or revenue operations lead",
-            "why": "Usually manages seat allocation and onboarding. Your route to a seats-on-day-one process for new hires."
+            "why": "A Manager, Revenue Operations role is open in Delhi. Until it is filled, find who covers sales tooling today; once filled, this person will own seat allocation and onboarding."
           },
           {
             "who": "Your existing admin or champion",
