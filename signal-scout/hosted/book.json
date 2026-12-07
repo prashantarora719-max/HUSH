@@ -1,11 +1,11 @@
 {
-  "refreshed": "2026-11-30",
+  "refreshed": "2026-12-07",
   "accounts": [
     {
       "name": "E2E Networks",
       "website": "e2enetworks.com",
       "seats": null,
-      "researched": "2026-11-30",
+      "researched": "2026-12-07",
       "brief": {
         "company_summary": "NSE-listed Indian cloud and AI infrastructure provider (GPU cloud), headquartered in Delhi. Larsen & Toubro has been a minority strategic shareholder since a deal announced in November 2024.",
         "open_gtm_roles": [
@@ -31,21 +31,14 @@
             "needs_seat": false
           },
           {
-            "title": "Inside Sales Executive",
+            "title": "Inside Sales Executive (unconfirmed, undated listing)",
             "team": "Sales",
-            "location": "Delhi NCR",
-            "url": "https://cutshort.io/job/Inside-Sales-Executive-Delhi-Noida-Gurugram-Ghaziabad-Faridabad-E2E-Networks-Limited-OTu6igsN",
-            "needs_seat": true
-          },
-          {
-            "title": "Enterprise Sales Manager, BFSI",
-            "team": "Sales",
-            "location": "Karnataka / Maharashtra",
-            "url": "https://freehire.me/companies/e2e-networks",
+            "location": "Delhi",
+            "url": "https://in.joblum.com/job/urgent-hiring-inside-sales-executive-delhi/2815937",
             "needs_seat": true
           }
         ],
-        "gtm_roles_total_estimate": 4,
+        "gtm_roles_total_estimate": 3,
         "signals": [
           {
             "category": "leadership",
@@ -79,13 +72,13 @@
           },
           {
             "category": "gtm_hiring",
-            "title": "Five open GTM roles, including a new Revenue Operations manager",
-            "detail": "The company's careers page lists Enterprise Sales (Mumbai / Bengaluru, 10 to 15 years, new-logo acquisition across startups and global capability centres), an Assistant Vice President, Commercial (Delhi) and a Manager, Revenue Operations (Delhi). Job boards also show an Inside Sales Executive (Delhi NCR, undated) and an Enterprise Sales Manager for BFSI, which did not reappear in this week's search.",
-            "date": "2026-11",
+            "title": "Three GTM roles on the careers page, including a first Revenue Operations manager",
+            "detail": "The company's careers page lists Enterprise Sales (Mumbai / Bengaluru, 10 to 15 years, new-logo acquisition across startups and global capability centres), an Assistant Vice President, Commercial (Delhi) and a Manager, Revenue Operations (Delhi), described as building the revenue operations function from the ground up. An Inside Sales Executive listing for Delhi appears on a job board without a date. The BFSI sales manager role seen on 23 November has not appeared for two weeks and has been removed.",
+            "date": "2026-12",
             "source_name": "E2E Networks careers page",
             "source_url": "https://www.e2enetworks.com/careers/jobs/all",
             "strength": 2,
-            "navigator_angle": "Four of these roles prospect or manage accounts and need a seat from day one. The Revenue Operations hire is the person who will own sales tooling and seat allocation."
+            "navigator_angle": "Revenue operations is being built from scratch, so sales tooling and process are being decided now. The enterprise and commercial hires each need a seat from day one."
           },
           {
             "category": "expansion",
@@ -129,13 +122,13 @@
           },
           {
             "category": "risk",
-            "title": "Share price has fallen for two weeks",
-            "detail": "The stock fell about 15% in the week of 16 to 20 November and a further 5% to about ₹452 on 23 November, hitting its lower circuit limit several times. No cause has been disclosed.",
-            "date": "2026-11-23",
-            "source_name": "Business Upturn",
-            "source_url": "https://businessupturn.com/finance/stock-market/why-are-e2e-networks-shares-locked-at-the-5-lower-circuit-today/",
+            "title": "Share price fell sharply in late November, then partly recovered",
+            "detail": "The stock fell about 15% in the week of 16 to 20 November and a further 5% on 23 November, then hit its 5% upper circuit after the ₹136 crore order was announced. No cause for the earlier fall was disclosed.",
+            "date": "2026-11-30",
+            "source_name": "Moneycontrol via TradingView",
+            "source_url": "https://www.tradingview.com/news/moneycontrol:bf06538b4094b:0-e2e-networks-shares-rise-5-on-bagging-rs-136-crore-international-order/",
             "strength": 1,
-            "navigator_angle": "Not a reason to hold back, since results and hiring are strong, but be aware of it: leadership may be more cost-conscious in the short term."
+            "navigator_angle": "Not a reason to hold back: results, orders and hiring are strong and the price has started to recover."
           },
           {
             "category": "funding_growth",
@@ -152,15 +145,15 @@
           "Anand Ganapathy joined as CRO in late September with a brief to build the GTM engine. Ask for an introduction and offer a review of how the team prospects today.",
           "E2E won a ₹136 crore, three-year order from an overseas AI developer on 28 November, and bought a US entity the week before. Ask how the team plans to find the next international customers.",
           "Enterprise sales, inside sales and commercial roles are open. Each new seller starts with an empty territory, so agree how they get seats in week one.",
-          "A Revenue Operations manager is being hired. Offer to help that person set up seat allocation and usage reporting from the start."
+          "Revenue operations is being built from the ground up. Offer to help set up seat allocation and usage reporting from the start, before habits form."
         ],
         "email": {
           "subject": "Supporting the enterprise sales build-out",
           "body": "Hi [Name],\n\nCongratulations on the new international order announced last week, and on Anand joining as CRO. With enterprise sales hires under way and the US entity now in place, it looks like the revenue team is scaling quickly.\n\nI would like to make sure Sales Navigator keeps up with that: new starters get access on day one, the right people have seats, and the team can map buyers at international AI companies where you do not yet have relationships.\n\nCould we find 30 minutes in the next two weeks? If it is useful, I would also welcome an introduction to Anand so I can understand his priorities for the team.\n\nBest regards,\n[Your name]"
         },
         "confidence": "medium",
-        "caveats": "Roles on the company's careers page come from a search summary of that page, since the page itself cannot be opened from here; the Inside Sales Executive listing is undated and the BFSI sales role did not reappear this week, so either may have closed. The international customer is unnamed. Current seat count is not entered. No layoffs or leadership departures were found.",
-        "play": "Get an introduction to the new CRO, Anand Ganapathy, before the year ends. The company just won a ₹136 crore overseas order, has four seat-eligible sales roles open and is hiring a Revenue Operations manager, so propose a seat plan for the new sellers and for international prospecting.",
+        "caveats": "Roles on the company's careers page come from a search summary of that page, since the page itself cannot be opened from here. The Inside Sales Executive listing is undated and an older listing for the same role dates from 2022, so treat it as unconfirmed. No new exchange filings dated December were found; the search may lag by a few days. The international customer is unnamed. Current seat count is not entered. No layoffs or leadership departures were found.",
+        "play": "Get an introduction to the new CRO, Anand Ganapathy, before the year ends. E2E is building its revenue operations function from scratch and hiring enterprise sellers after a ₹136 crore overseas order, so propose a seat plan now, while tooling decisions are still open.",
         "contacts": [
           {
             "who": "Anand Ganapathy, Chief Revenue Officer",
@@ -172,7 +165,7 @@
           },
           {
             "who": "Sales operations or revenue operations lead",
-            "why": "A Manager, Revenue Operations role is open in Delhi. Until it is filled, find who covers sales tooling today; once filled, this person will own seat allocation and onboarding."
+            "why": "A Manager, Revenue Operations role is open in Delhi to build the function from the ground up. Until it is filled, find who covers sales tooling today; once filled, this person will own seat allocation and onboarding."
           },
           {
             "who": "Your existing admin or champion",
